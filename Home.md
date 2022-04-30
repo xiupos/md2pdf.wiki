@@ -29,7 +29,7 @@
 
 ↓Pandocで変換
 
-![本文の例](./src/img/text_sample.png)
+![本文の例](https://github.com/xiupos/md2pdf/raw/master/src/img/text_sample.png)
 
 Pandocによる日本語Markdown文書の変換時の改行・空白についてはこちらで詳しく説明されています:<https://qiita.com/zr_tex8r/items/5a62804ca493b77e793c>
 
@@ -103,7 +103,7 @@ Setex形式による見出しも利用可能。
 
 ↓Pandocで変換
 
-![見出しの例](./src/img/headline_sample.png)
+![見出しの例](https://github.com/xiupos/md2pdf/raw/master/src/img/headline_sample.png)
 
 見出しのトップレベルは変換時のオプション`--top-level-division={{トップレベル}}`で変更可能。上の例は`section`にしている。`part`, `chapter`, `section`, `default`が利用可能。
 
@@ -202,7 +202,7 @@ Markdownなら*斜体の文字*、\LaTeX なら*下線付き文字*になる。P
 
 ↓Pandocで変換
 
-![装飾の例](./src/img/decoration_sample.png)
+![装飾の例](https://github.com/xiupos/md2pdf/raw/master/src/img/decoration_sample.png)
 
 <details><summary>LaTeX変換結果</summary><div>
 
@@ -232,7 +232,7 @@ Markdownなら\emph{斜体の文字}、\LaTeX なら\emph{下線付き文字}に
 
 ↓Pandocで変換
 
-![リンクの例](./src/img/url_sample.png)
+![リンクの例](https://github.com/xiupos/md2pdf/raw/master/src/img/url_sample.png)
 
 リンクは`<>`で囲んで上げないと認識されない。
 
@@ -261,7 +261,7 @@ Markdownなら\emph{斜体の文字}、\LaTeX なら\emph{下線付き文字}に
 
 ↓Pandocで変換
 
-![引用の例](./src/img/quote_sample.png)
+![引用の例](https://github.com/xiupos/md2pdf/raw/master/src/img/quote_sample.png)
 
 引用は`quote`が使用されるが、引用のネストには対応していない。
 
@@ -306,7 +306,7 @@ Markdownなら\emph{斜体の文字}、\LaTeX なら\emph{下線付き文字}に
 
 ↓Pandocで変換
 
-![リストの例](./src/img/list_sample.png)
+![リストの例](https://github.com/xiupos/md2pdf/raw/master/src/img/list_sample.png)
 
 リストを挿入すると`\tightlist`というコマンドが使われる。が、これはLaTeX には存在しないので適当なところで定義してあげる必要がある。私は`template.tex`で
 
@@ -345,7 +345,7 @@ A)  派生作品
 
 が↓になる
 
-![さらに空気を読んでくれるリストの例](./src/img/fancy_lists_sample.png)
+![さらに空気を読んでくれるリストの例](https://github.com/xiupos/md2pdf/raw/master/src/img/fancy_lists_sample.png)
 
 <details><summary>LaTeX変換結果</summary><div>
 
@@ -432,7 +432,7 @@ A)  派生作品
 
 ↓Pandocで変換
 
-![表の例](./src/img/table_sample.png)
+![表の例](https://github.com/xiupos/md2pdf/raw/master/src/img/table_sample.png)
 
 Pandocによる表の変換では`longtable`が使われる。Markdownで`:キャプション`のようにコロンで始まる行(あるいは`Table:`で始まる行)を追加することでキャプションをつけることができる。
 pandoc-crossrefを利用していれば`{#tbl:hoge}`のように書くことで`[@tbl:hoge]`で相互参照が可能。
@@ -496,7 +496,7 @@ _ _ _
 
 ↓Pandocで変換
 
-![水平線の例](./src/img/rule_sample.png)
+![水平線の例](https://github.com/xiupos/md2pdf/raw/master/src/img/rule_sample.png)
 
 <details><summary>LaTeX変換結果</summary><div>
 
@@ -538,7 +538,7 @@ _ _ _
 
 ↓Pandocで変換
 
-![画像挿入の例](./src/img/image_sample_0.png)
+![画像挿入の例](https://github.com/xiupos/md2pdf/raw/master/src/img/image_sample_0.png)
 
 通常のMarkdown同様に画像の挿入ができる。上に示したフォーマット以外ではepsなども挿入できる。挿入行の末尾に`{width=50%}`と書けば本文横幅の50%の大きさで挿入される(縦横比を保つために<https://github.com/detteiu8383/Markdown2PDF/blob/d3957576c6f298a215e00839336d5ec1164e40f2/src/templates/template.tex#L37-L42>の記述が必要)。画像挿入直前に`\captionsetup{labelformat=empty,labelsep=none}`と書けば`図1:`の部分を消すことができる。ただしこの場合表示されなくなっているだけで相互参照の番号は設定されているので、参照すれば`図1`と参照されるし、この次に挿入した図は`図2`になる。
 
@@ -567,7 +567,7 @@ _ _ _
 
 ↓Pandocで変換
 
-![画像横ならべの例](./src/img/image_sample_1.png)
+![画像横ならべの例](https://github.com/xiupos/md2pdf/raw/master/src/img/image_sample_1.png)
 
 `<div>...</div>`で囲うと`\subfloat[]{}`によって下端揃えで並べられる。具体的な書き方は何となくわかってほしい。サイズ指定を行って横幅合計100%以下になるようにしよう。デフォルトでは中央に隙間なく寄せられてしまうのでLaTeX の`\hspace{}`や`\hfill`コマンドでスペースを開けるといい感じ。
 
@@ -633,7 +633,7 @@ pandoc-crossrefを利用していれば`{#fig:hoge}`でラベル付け、`[@fig:
 
 ↓Pandocで変換
 
-![脚注の例](./src/img/footnote_sample.png)
+![脚注の例](https://github.com/xiupos/md2pdf/raw/master/src/img/footnote_sample.png)
 
 通常のMarkdownの脚注機能が使える。上の例で複数箇所に`[^amamiya]`と記述しても1つの脚注にリンクはせず、同内容の脚注が何個も書かれてしまうため、複数個所で同内容を参照したい場合はLaTeXコマンドの`\footnotemark[{{番号}}]`を用いる。
 
