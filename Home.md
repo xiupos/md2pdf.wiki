@@ -1,4 +1,4 @@
-# Markdown2PDF
+## How to Use
 
 1. `main.md`を編集して
 2. `references.bib`を編集して
