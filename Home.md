@@ -8,8 +8,9 @@
 
 ## 必要な物
 
+- GNU Make
 - Docker
-- docker-compose
+- `zip`
 
 ## Markdown形式とLaTeX コマンドの対応
 
